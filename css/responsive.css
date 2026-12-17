@@ -1,22 +1,15 @@
 
+/* =========================================
+   TABLET & SMALL LAPTOP
+   768px - 1170px
+========================================= */
 
-/* =================================
-   TABLET
-   ================================= */
 @media (max-width: 1170px) {
 
     .left-sidebar,
-    .right-sidebar,
-    .header-center {
+    .right-sidebar {
         display: none;
     }
-
-    /* .header-center .dashboard,
-    .header-center .gaming {
-        display: none;
-    } */
-
-    
 
     .main-container {
         justify-content: center;
@@ -24,7 +17,7 @@
 
     .feed {
         width: 100%;
-        max-width: 590px;
+        max-width: 650px;
         padding: 10px 15px;
     }
 
@@ -33,25 +26,107 @@
     }
 
     .post-input {
-        width: 350px;
+        width: 100%;
+        max-width: 400px;
     }
-
 
     .mobile-overlay {
         display: none;
     }
 }
 
+/* =========================================
+   SMALL LAPTOP
+   1024px - 1170px
+========================================= */
 
-/* =================================
+@media (min-width: 1024px) and (max-width: 1170px) {
+
+    .header {
+        padding: 0 20px;
+    }
+
+    .header-center {
+        display: flex;
+        gap: 25px;
+    }
+
+    .header-center a {
+        font-size: 20px;
+    }
+
+    .header-right {
+        gap: 8px;
+    }
+
+    .feed {
+        max-width: 680px;
+        padding: 12px 20px;
+    }
+
+    .stories {
+        gap: 10px;
+    }
+}
+
+/* =========================================
+   TABLET
+   551px - 1023px
+========================================= */
+
+@media (min-width: 551px) and (max-width: 1023px) {
+
+    .header {
+        padding: 0 15px;
+    }
+
+    .header-center {
+        display: none;
+    }
+
+    .header-left {
+        gap: 12px;
+    }
+
+    .header-right {
+        gap: 6px;
+    }
+
+    .feed {
+        width: 100%;
+        max-width: 650px;
+        padding: 10px 14px;
+    }
+
+    .create-post {
+        padding: 12px;
+    }
+
+    .post-input {
+        width: 100%;
+    }
+
+    .story {
+        flex-shrink: 0;
+    }
+}
+
+/* =========================================
    MOBILE
-   ================================= */
+   550px AND BELOW
+========================================= */
 
 @media (max-width: 550px) {
 
+    /* HEADER */
+
     .header {
         position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
         padding: 0 10px;
+        z-index: 1000;
     }
 
     .header-left {
@@ -62,7 +137,6 @@
     }
 
     .header-left > a {
-        font-size: 32px;
         display: none;
     }
 
@@ -70,10 +144,10 @@
         display: none;
     }
 
-    
-    .search-bar { 
-        position:absolute;
+    .search-bar {
+        position: absolute;
         right: 136px;
+
         width: 38px;
         height: 38px;
         padding: 0;
@@ -83,7 +157,7 @@
         justify-content: center;
 
         border-radius: 50%;
-    } 
+    }
 
     .header-center {
         display: none;
@@ -99,13 +173,19 @@
         height: 38px;
     }
 
-    .hamburgar{
+    .header-left-buttons {
         display: flex;
         align-items: center;
+    }
+
+    .hamburgar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
         gap: 10px;
     }
 
-    .hamburgar i{
+    .hamburgar i {
         font-size: 22px;
     }
 
@@ -114,19 +194,23 @@
         border-radius: 8px;
     }
 
-    .header-right .menu{
+    .header-right .menu {
         display: none;
     }
 
-    /* sidebar */ 
+    /* SIDEBAR */
+
     .mobile-overlay {
         position: fixed;
         top: var(--header-height);
         left: 280px;
         right: 0;
-        height: calc(100vh - var(--header-height));
+        bottom: 0;
+
         background-color: rgba(0, 0, 0, 0.4);
+
         z-index: 998;
+        display: none;
     }
 
     .mobile-overlay.active {
@@ -135,18 +219,23 @@
 
     .left-sidebar.mobile-open {
         display: block;
+
         position: fixed;
         top: var(--header-height);
         left: 0;
+
         width: 280px;
-        height: calc(100vh - var(--header-height));
+        height: calc(100dvh - var(--header-height));
+
         background-color: var(--bg-card);
+
         z-index: 999;
+
         padding: 16px;
         overflow-y: auto;
     }
 
-    /* Feed */
+    /* MAIN FEED */
 
     .feed {
         width: 100%;
@@ -155,12 +244,12 @@
         gap: 8px;
     }
 
-
-    /* Create Post */
+    /* CREATE POST */
 
     .create-post {
         height: auto;
         padding: 10px;
+
         align-items: stretch;
         gap: 8px;
     }
@@ -170,13 +259,12 @@
     }
 
     .post-input {
-        width: 100px;
-        max-width: 400px;
+        width: 100%;
+        max-width: none;
     }
 
-
-    .post-actions> :first-child,
-    .post-actions> :last-child{
+    .post-actions > :first-child,
+    .post-actions > :last-child {
         display: none;
     }
 
@@ -184,21 +272,25 @@
         flex: 1;
     }
 
-
-    /* Stories */
+    /* STORIES */
 
     .stories {
         gap: 8px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .stories::-webkit-scrollbar {
+        display: none;
     }
 
     .story {
         width: 110px;
         height: 165px;
-        /* border: 2px solid red; */
+        flex-shrink: 0;
     }
 
-
-    /* Post */
+    /* POSTS */
 
     .post-header {
         padding: 8px;
@@ -218,16 +310,12 @@
     .post-interactions {
         padding: 5px;
     }
-
-    .post-interactions .post-button {
-        /* flex: 1; */
-    }
 }
 
-
-/* =================================
+/* =========================================
    SMALL MOBILE
-   ================================= */
+   380px AND BELOW
+========================================= */
 
 @media (max-width: 380px) {
 
@@ -236,18 +324,17 @@
     }
 
     .search-bar {
-        right:90px;
+        right: 90px;
         width: 36px;
         height: 36px;
     }
-
 
     .header-right button {
         width: 36px;
         height: 36px;
     }
 
-    .header-right .account{
+    .header-right .account {
         display: none;
     }
 
@@ -274,5 +361,20 @@
 
     .about-author p {
         font-size: 12px;
+    }
+}
+
+/* =========================================
+   VERY SHORT MOBILE SCREENS
+========================================= */
+
+@media (max-height: 500px) and (max-width: 550px) {
+
+    .left-sidebar.mobile-open {
+        overflow-y: auto;
+    }
+
+    .mobile-overlay {
+        bottom: 0;
     }
 }

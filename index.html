@@ -4,24 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Facebook.com</title>
-    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/sidebar.css">
     <link rel="stylesheet" href="css/feed.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/postmodal.css">
 </head>
 <body>
 
-    <header class="header">
+    <div class="container">
+        <header class="header">
         <div class="mobile-overlay"></div>
         <div class="header-left">
             <a href="#"><i class="fa-brands fa-facebook"></i></a>
-            <div class="hamburgar">
-                <i class="fa-solid fa-bars"></i>
-                <h2>facebook</h2>
+             
+            <div class="header-left-buttons">
+                <button
+                class="hamburgar"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-controls="left-sidebar"
+                aria-expanded="false"
+            >
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+                <span>facebook</span>
             </div>
+
             <div class="search-bar">
                 <span><i class="fa-solid fa-magnifying-glass"></i></span>
                 <input type="text" placeholder="Search Facebook" aria-label="Search" class="searchbar-input">
@@ -31,23 +47,23 @@
 
         <nav class="header-center">
 
-            <a href="" class="home">
+            <a href="#" class="home">
                 <i class="fa-solid fa-house"></i>
             </a>
 
-            <a href="" class="reels">
+            <a href="#" class="reels">
                 <i class="fa-solid fa-clapperboard"></i>
             </a>
 
-            <a href="" class="dashboard">
+            <a href="#" class="dashboard">
                 <i class="fa-solid fa-chart-column"></i>
             </a>
 
-            <a href="" class="groups">
+            <a href="#" class="groups">
                 <i class="fa-solid fa-user-group"></i>
             </a>
 
-            <a href="" class="gaming">
+            <a href="#" class="gaming">
                 <i class="fa-solid fa-gamepad"></i>
             </a>
 
@@ -68,70 +84,70 @@
             </button>
 
             <button class="account"
-            ><img src="/assets/image1.jpg" alt="">
+            ><img src="assets/image1.jpg" alt="">
             </button>
 
         </div>
-    </header>
+        </header>
 
-    <div class="main-container">
+        <div class="main-container">
 
-        <aside class="left-sidebar">
+        <aside class="left-sidebar" id="left-sidebar">
 
             <!-- profile -->
             <div class="profile sidebar-item">
-                <img src="/assets/image1.jpg" class="avatar-sm" alt="Profile">
-                <span>Profile</span>
+                <img src="assets/image1.jpg" class="avatar-sm" alt="Profile">
+                <span class="profileName">Profile</span>
             </div>
             
             <!-- main-nav -->
             <nav class="sidebar-nav"> 
-                <a href="" class="sidebar-item">
+                <a href="#" class="sidebar-item">
                     <i class="fa-solid fa-wand-magic-sparkles"></i>
                     <span>Meta AI</span>
                 </a>
 
-                <a href="" class="sidebar-item">
+                <a href="#" class="sidebar-item">
                     <i class="fa-solid fa-user-group"></i>
                     <span>Friends</span>
                 </a>
 
-                <a href="" class="sidebar-item">
+                <a href="#" class="sidebar-item">
                     <i class="fa-solid fa-chart-column"></i>
                     <span>Dashboard</span>
                 </a>
 
-                <a href="" class="sidebar-item">
+                <a href="#" class="sidebar-item">
                      <i class="fa-solid fa-clock-rotate-left"></i>
                     <span>Memories</span>
                 </a>
 
-                <a href="" class="sidebar-item">
+                <a href="#" class="sidebar-item">
                     <i class="fa-solid fa-bookmark"></i>
                     <span>Saved</span>
                 </a>
 
-                <a href="" class="sidebar-item">
+                <a href="#" class="sidebar-item">
                     <i class="fa-solid fa-users"></i>
                     <span>Groups</span>
                 </a>
 
-                <a href="" class="sidebar-item">
+                <a href="#" class="sidebar-item">
                     <i class="fa-solid fa-clapperboard"></i>
                     <span>Reels</span>
                 </a>
 
-                <a href="" class="sidebar-item">
+                <a href="#" class="sidebar-item">
                     <i class="fa-solid fa-rss"></i>
                     <span>Feeds</span>
                 </a>
 
-                <a href="" class="sidebar-item">
+                <a href="#" class="sidebar-item">
                     <i class="fa-solid fa-calendar-days"></i>
-                    <span>Event</span>
+                    <span>Events</span>
                 </a>
 
-                <a href="" class="sidebar-item">
+                <a href="#" class="sidebar-item">
                     <i class="fa-solid fa-chevron-down"></i>
                     <span>See More</span>
                 </a>
@@ -146,8 +162,8 @@
                 <h3>Your Shortcuts</h3>
 
                 <a href="#" class="sidebar-item">
-                    <img src="/assets/image5.jpg" alt="shortcuts" class="shortcut-image">
-                    <span>Magic Swape puzzle</span>
+                    <img src="assets/image5.jpg" alt="shortcuts" class="shortcut-image">
+                    <span>Magic Swap Puzzle</span>
                 </a>
               </div>
 
@@ -157,15 +173,15 @@
         <main class="feed">
             <section class="create-post">
                 <div class="create-newpost">
-                    <img src="/assets/image1.jpg" alt="" class="avatar-sm">
-                    <button class="post-input">What's on your mind, Mehdi?</button>
+                    <img src="assets/image1.jpg" alt="" class="avatar-sm">
+                    <button class="post-input">What's on your mind?</button>
                 </div>
                 <div class="post-actions">
                     <button class="post-action-live">
                         <i class="fa-solid fa-video"></i>
                     </button>
 
-                    <button class="post-action-img">
+                    <button class="post-action-img" type="button" aria-label="Add photo">
                         <i class="fa-solid fa-image"></i>
                     </button>
 
@@ -177,7 +193,7 @@
             <section class="stories">
 
                 <div class="story create-story">
-                    <img src="/assets/image1.jpg" alt="">
+                    <img src="assets/image1.jpg" alt="">
                     <div class="create-story-button">
                         <i class="fa-solid fa-plus "></i>
                     </div>
@@ -185,37 +201,37 @@
                 </div>
 
                 <div class="story">
-                    <img src="/assets/image2.jpg" alt="">
+                    <img src="assets/image2.jpg" alt="">
                     <div class="story-profile">
-                        <img src="/assets/image1.jpg" alt="" class="avatar-sm">
+                        <img src="assets/image1.jpg" alt="" class="avatar-sm">
                     </div>
                     <span>Mehdi Barcha</span>
                 </div>
                 <div class="story">
-                    <img src="/assets/image3.jpg" alt="">
+                    <img src="assets/image3.jpg" alt="">
                     <div class="story-profile">
-                        <img src="/assets/image1.jpg" alt="" class="avatar-sm">
+                        <img src="assets/image1.jpg" alt="" class="avatar-sm">
                     </div>
                     <span>Mehdi Barcha</span>
                 </div>
                 <div class="story">
-                    <img src="/assets/image4.jpg" alt="">
+                    <img src="assets/image4.jpg" alt="">
                     <div class="story-profile">
-                        <img src="/assets/image1.jpg" alt="" class="avatar-sm">
+                        <img src="assets/image1.jpg" alt="" class="avatar-sm">
                     </div>
                     <span>Mehdi Barcha</span>
                 </div>
                 <div class="story">
-                    <img src="/assets/image6.jpg" alt="">
+                    <img src="assets/image6.jpg" alt="">
                     <div class="story-profile">
-                        <img src="/assets/image1.jpg" alt="" class="avatar-sm">
+                        <img src="assets/image1.jpg" alt="" class="avatar-sm">
                     </div>
                     <span>Mehdi Barcha</span>
                 </div>
                 <div class="story">
-                    <img src="/assets/image3.jpg" alt="">
+                    <img src="assets/image3.jpg" alt="">
                     <div class="story-profile">
-                        <img src="/assets/image1.jpg" alt="" class="avatar-sm">
+                        <img src="assets/image1.jpg" alt="" class="avatar-sm">
                     </div>
                     <span>Mehdi Barcha</span>
                 </div>
@@ -225,7 +241,7 @@
 
                 <div class="post-header">
                     <div class="poster-profile-info">
-                        <img src="/assets/image1.jpg"
+                        <img src="assets/image1.jpg"
                             alt="Mehdi Barcha"
                             class="avatar-sm">
 
@@ -254,20 +270,23 @@
                 </div>
 
                 <div class="content">
-                    <img src="/assets/image6.jpg" alt="Post image">
+                    <img src="assets/image6.jpg" alt="Post image">
                 </div>
 
                 <div class="post-interactions">
-                    <button class="post-button" type="button">
-                        <i class="fa-regular fa-thumbs-up"></i>
+                    <button class="post-button" id="likeBtn" type="button">
+                        <i class="fa-solid fa-thumbs-up"></i>
+                        <span>1.2k</span>
                     </button>
 
                     <button class="post-button" type="button">
                         <i class="fa-regular fa-comment"></i>
+                        <span>100</span>
                     </button>
 
                     <button class="post-button" type="button">
                         <i class="fa-solid fa-share"></i>
+                        <span>100</span>
                     </button>
                 </div>
 
@@ -282,55 +301,13 @@
             </div>
         </aside>
 
-    </div>
-    <div class="post-modal">
-        <div class="modal-header">
-            <div class="modal-header-content">
-                <button class="close-modal"><i class="fa-solid fa-xmark"></i></button>
-                <h3>New Post</h3>
-                <button class="next-button">Next</button>
-            </div>
-        </div>
-        <div class="profile">
-                <img src="/assets/image1.jpg" alt="" class="avatar-sm">
-                <span>Mehdi Barcha</span>
-        </div>
-        <div class="modal-body">
-            <div class="modal-links">
-                <ul>
-                    <li>
-                        <i class="fa-solid fa-music"></i>
-                        <a href="">Music</a>
-                    </li>
-                    <li>
-                        <i class="fa-solid fa-music"></i>
-                        <a href="">Music</a>
-                    </li>
-                    <li>
-                        <i class="fa-solid fa-music"></i>
-                        <a href="">Music</a>
-                    </li>
-                    <li>
-                        <i class="fa-solid fa-music"></i>
-                        <a href="">Music</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="input-text">
-                <p>What's on your mind, Mehdi?</p>
-            </div>
-        </div>
-        <div class="modal-footer">
-            <ul>
-                <li>
-                    <i class="fa-solid fa-user-group"></i>
-                    <a href="">Friends</a>
-                </li>
-                <li></li>
-                <li></li>
-            </ul>
         </div>
     </div>
-<script src="javascript/script.js"></script>
+
 </body>
+
+<script src="javascript/modules/script.js"></script>
+<script src="javascript/modules/likes.js"></script>
+<script src="javascript/modules/modal.js"></script>
+
 </html>

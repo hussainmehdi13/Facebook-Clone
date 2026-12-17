@@ -40,8 +40,30 @@
     width: 300px;
 }
 
-.hamburgar{
+
+/* Accessible hamburger button */
+.hamburgar {
+    border: none;
+    padding: 8px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* .hamburgar:focus-visible {
+    outline: 2px solid var(--primary-color, #1877f2);
+    outline-offset: 3px;
+} */
+.header-left-buttons {
     display: none;
+    align-items: center;
+
+}
+.header-left-buttons span{
+    font-size: x-large;
+    font-weight: bold;
+    color: var(--brand-blue);
 }
 
 
